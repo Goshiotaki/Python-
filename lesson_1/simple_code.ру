@@ -1,15 +1,15 @@
 print("hello world")
 
-first_number = 10
-second_number = 25
+a = 10
+b = 25
 
-print(first_number + second_number)
+print(a + b)
 
-difference = second_number - first_number
+difference = b - a
 print(difference)
 
 city = "Stockholm"
 print(city)
 
-first_number = 50
-print(first_number)
+a = 50
+print(a)
